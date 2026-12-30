@@ -104,6 +104,28 @@
       "tags_en": [
         "Minecraft"
       ]
+    },
+        {
+      "name": "PureQuiz",
+      "name_en": "PureQuiz",
+      "description": "只是一个简单的OCS AI题库",
+      "description_en": "A simple OCS question bank.",
+      "group": "services",
+      "links": [
+        {
+          "text": "访问",
+          "text_en": "Visit",
+          "href": "https://quiz.neokoni.ink/"
+        }
+      ],
+      "tags": [
+        "OCS",
+        "API"
+      ],
+      "tags_en": [
+        "OCS",
+        "API"
+      ]
     }
   ]
 }
